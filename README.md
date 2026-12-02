@@ -2,11 +2,11 @@
 
 Turn SEO evidence into verifiable decisions.
 
-The latest published engine prerelease is **TSEP 0.3.0-draft.9**, published on 26 October 2026. Its specification defines 44 controls and 98 atomic rules. Qualification passed locally and in all seven GitHub environments on the merge commit. The prerelease includes the reproducible distribution, SHA-256 checksums and the qualification receipt. [Published prerelease](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.9) · [History](CHANGELOG.md).
-
-The repository’s `main` branch contains **0.3.0-draft.10** after PR #7. The post-merge check passed in six Linux environments and failed on macOS with Python 3.14. The published prerelease remains draft.9. [Post-merge verification](https://github.com/web-evidence/tsep/actions/runs/46674964199).
-
 **Evidence interchange format initiated by Edikka · [Français](README.fr.md)**
+
+The latest published prerelease is **TSEP 0.3.0-draft.9**. The `main` branch contains **0.3.0-draft.10**, which is unpublished. [Published prerelease](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.9) · [History](CHANGELOG.md).
+
+[![CI status on main](https://github.com/web-evidence/tsep/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/web-evidence/tsep/actions/workflows/verify.yml?query=branch%3Amain)
 
 Share a technical SEO assessment that its recipient can inspect, replay and
 challenge: stable identifiers, explicit scope, evidence linked to findings and

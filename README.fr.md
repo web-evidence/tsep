@@ -2,11 +2,11 @@
 
 Transformer des preuves SEO en décisions vérifiables.
 
-La dernière préversion publiée du moteur est **TSEP 0.3.0-draft.9**, le 26 octobre 2026. Sa spécification définit 44 contrôles et 98 règles atomiques. La qualification a réussi localement et dans les sept environnements GitHub sur le commit de fusion. La préversion contient le paquet reproductible, ses empreintes SHA-256 et le reçu de qualification. [Préversion publiée](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.9) · [Historique](CHANGELOG.md).
-
-La branche `main` contient **0.3.0-draft.10** depuis la fusion de la PR nº 7. La qualification après fusion a réussi sur les six environnements Linux et échoué sur macOS avec Python 3.14. La préversion publiée reste draft.9. [Vérification après fusion](https://github.com/web-evidence/tsep/actions/runs/46674964199).
-
 **Format d’échange de preuves initié par Edikka · [English](README.md)**
+
+La dernière préversion publiée est **TSEP 0.3.0-draft.9**. La branche `main` contient **0.3.0-draft.10**, encore non publiée. [Préversion publiée](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.9) · [Historique](CHANGELOG.md).
+
+[![État de la CI sur main](https://github.com/web-evidence/tsep/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/web-evidence/tsep/actions/workflows/verify.yml?query=branch%3Amain)
 
 Transmettre un audit SEO technique que son destinataire peut examiner, rejouer et
 contester : mêmes identifiants, périmètre explicite, preuves liées aux constats et
