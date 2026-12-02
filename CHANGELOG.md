@@ -1,13 +1,16 @@
 ## 0.3.0-draft.10 — 2026-10-26
 
-Candidat local non publié / Unpublished local candidate.
+Candidat non publié / Unpublished candidate.
 
 - FR : sondes publiques TS03-A02 et TS06-A02 avec plan préalable ; profil d’accès TS07 lié à une preuve ou une déclaration explicite ; aucune conformité globale déduite de la sonde seule. Migration normative explicite, profils historiques conservés.
 - EN: public TS03-A02 and TS06-A02 probes with a prior plan; TS07 access profile bound to evidence or an explicit declaration; no whole-control conformity inferred from the probe alone. Explicit normative migration, historical profiles retained.
 - FR/EN : lecture bornée et réversible des BOM de transport des journaux GitHub / bounded reversible reading of GitHub log transport BOMs. Aucun nouveau succès du contrôle court revendiqué / No new short-check success claimed.
 - FR : un C global sur TS03 ou TS06 exige désormais A01 et A02. Sous le nouveau profil TS07, un refus 401/403 au seul client de test reste NT ; un Disallow prouvé reste NC.
 - EN: whole-control C for TS03 or TS06 now requires A01 and A02. Under the new TS07 profile, a 401/403 denial to the test client alone stays NT; proven Disallow stays NC.
-- [Migration FR/EN](docs/migration-0.3.0-draft.10.md). Qualification locale et distante du candidat exact encore requise / Exact-candidate local and remote qualification still required.
+- [Migration FR/EN](docs/migration-0.3.0-draft.10.md). Le candidat `a86aba3f` a réussi la qualification locale et les sept environnements de la PR nº 7. La qualification après fusion reste distincte. / Candidate `a86aba3f` passed local qualification and all seven PR #7 environments. Post-merge qualification is tracked separately. [GitHub CI](https://github.com/web-evidence/tsep/actions/runs/40314662930).
+
+- FR : le contrôle d’identité de la fusion `ee0c2de` et les six environnements Linux ont réussi. L’environnement macOS/Python 3.14 a signalé 14 échecs de tests, dont 13 scénarios TS37. La qualification après fusion reste incomplète.
+- EN: merge identity passed on `ee0c2de`, as did all six Linux environments. The macOS/Python 3.14 job reported 14 test failures, including 13 TS37 scenarios. Post-merge qualification remains incomplete. [Post-merge verification](https://github.com/web-evidence/tsep/actions/runs/46674964199).
 
 ## 0.3.0-draft.9 — 2026-10-25
 
@@ -842,3 +845,82 @@ qualité de lecture des données, pas une performance nécessairement bonne.
 Toute inconnue non bloquante empêche désormais le GO ; tous les résultats NA ne
 valent pas une recette réussie. Les références historiques ne sont pas toutes
 revérifiées. Aucune publication, adoption, collecte ou revue indépendante nouvelle.
+
+## Notes de préparation des anciens README / Earlier README preparation notes
+
+Les mentions d’état ci-dessous sont celles de la préparation des versions historiques. Les entrées de version ci-dessus donnent leur statut de publication daté. / The statements below record historical preparation status. The version entries above record dated publication status.
+
+### English
+
+0.3.0-draft.3 preparation:38 rule-bearing controls /85 rules, TS21/22/40 batch. Synthetic cases and supplied reviews; no actual indexing or causality inferred. [Contrat / contract](docs/indexing-locale-evidence.md), [migration](docs/migration-0.3.0-draft.3.md).
+
+0.3.0-draft.2 preparation:35 rule-bearing controls /79 atomic rules. TS09/11/19/20/38 supplied-source/review batch; [contract](docs/url-policy-evidence.md), [migration](docs/migration-0.3.0-draft.2.md). Synthetic examples, no publication or application change.
+
+[TS25 — présence critique fournie / supplied critical presence](docs/critical-presence-evidence.md), [draft.44 migration](docs/migration-draft.44.md).
+
+[TS24 — rôle x-default fourni / supplied x-default role](docs/xdefault-role-evidence.md), [draft.41 migration](docs/migration-draft.41.md).
+
+[TS23 — hreflang fourni / supplied hreflang](docs/hreflang-reciprocity-evidence.md), [draft.39 migration](docs/migration-draft.39.md).
+
+[TS18 — graphe et inventaires fournis / supplied graph and inventories](docs/graph-reconciliation-evidence.md), [draft.38 migration](docs/migration-draft.38.md).
+
+[TS16 — liens entrants fournis / supplied incoming links](docs/incoming-links-evidence.md), [draft.37 migration](docs/migration-draft.37.md).
+
+[TS17 — liens essentiels fournis / supplied essential links](docs/essential-links-evidence.md), [draft.36 migration](docs/migration-draft.36.md).
+
+[TS15 — fichiers sitemap fournis / supplied sitemap files](docs/sitemap-files-evidence.md), [draft.35 migration](docs/migration-draft.35.md).
+
+[TS33 — validation layers / couches de validation](docs/structured-validation-evidence.md), [draft.34 migration](docs/migration-draft.34.md).
+
+TS32: [declared JSON-LD identity corpus](docs/structured-identity-evidence.md), [draft.33 migration](docs/migration-draft.33.md). Supplied corpus coherence and bound reviews; no temporal stability claim.
+TS31: [JSON-LD/content evidence](docs/structured-content-evidence.md), [draft.32 migration](docs/migration-draft.32.md). Supplied graph-bound reviews; no authenticated visibility or rich-result guarantee.
+
+TS36: [release follow-up](docs/release-monitoring.md), [intake and closure](docs/release-monitoring-intake.md), [draft.31 migration](docs/migration-draft.31.md). Authored cases only; no real future stage completed.
+
+**0.3.0-draft.1 preparation** — TS13/TS14 only; RC1 rules retained, 30 controls /70 rules. [Contract](docs/sitemap-quality-evidence.md), [migration](docs/migration-0.3.0-draft.1.md). Synthetic exercises, no publication or application change.
+
+Historical base:
+
+**RC1: 0.2.0-rc.1** — all TS01–TS44 retained; 28 controls /67 executable atomic rules. TS03 uses synthetic .invalid captures only. [Current 44-control matrix](docs/control-implementation-status.md), [TS03 evidence](docs/ts03-response-evidence.md), [migration](docs/migration-0.2.0-rc.1.md), [application integration dossier](docs/app-integration-roadmap.en.md). No real-site use is verified by this prerelease.
+
+TS08 [native inspections](docs/inspection-evidence.md) and [acquisition](docs/search-console-acquisition.md) remain available.
+
+Optional TS31–33 preparation: [supplied rendered states and source/DOM comparison](docs/jsonld-rendered-observation.md), without browser collection or control outcomes. October12 priority: TS08 then TS12, qualification before the application; TS36 is now available; TS31–33 follow.
+
+Preparing TS31–33: [offline JSON-LD processing](docs/jsonld-processing.md), then [attributed HTML extraction and combined scripts](docs/jsonld-html-observation.md). Frozen contradictory cases and exact replay; effective bases, visible facts and validators remain to qualify. These components add no TS31–33 rules.
+
+The [TS39 laboratory](docs/delivery-laboratory.md) adds eight prefrozen experiments, 38 actual local origin/cache HTTP exchanges, repair with purge and offline replay; pages and reviews remain fictional.
+
+TS39 has [three delivery rules](docs/delivery-evidence.md): prior matrix, per-context signals and cache attribution, with bound reviews and explicit unknowns.
+[Current versions and remaining evidence / Versions et preuves manquantes](docs/control-implementation-status.md).
+
+### Français
+
+Préparation0.3.0-draft.3 : 38 contrôles à règles /85 règles, lot TS21/22/40. Cas synthétiques et revues fournies ; aucune indexation réelle ou causalité déduite. [Contrat / contract](docs/indexing-locale-evidence.md), [migration](docs/migration-0.3.0-draft.3.md).
+
+Préparation 0.3.0-draft.2 : 35 contrôles avec règles /79 règles atomiques. Lot TS09/11/19/20/38, source et revues fournies ; [contrat](docs/url-policy-evidence.md), [migration](docs/migration-0.3.0-draft.2.md). Exemples synthétiques, aucune publication ni modification applicative.
+
+TS32 : [corpus d’identités JSON-LD déclaré](docs/structured-identity-evidence.md), [migration draft.33](docs/migration-draft.33.md). Cohérence du corpus fourni et revues liées ; aucune stabilité temporelle établie.
+TS31 : [preuves JSON-LD/contenu](docs/structured-content-evidence.md), [migration draft.32](docs/migration-draft.32.md). Revues liées aux graphes fournis ; aucune visibilité authentifiée ni résultat enrichi garanti.
+
+TS36 : [suivi après changement](docs/release-monitoring.md), [import et clôture](docs/release-monitoring-intake.md), [migration draft.31](docs/migration-draft.31.md). Cas rédigés uniquement ; aucune échéance réelle future accomplie.
+
+**Préparation 0.3.0-draft.1** — TS13/TS14 uniquement ; règles RC1 conservées, 30 contrôles /70 règles. [Contrat](docs/sitemap-quality-evidence.md), [migration](docs/migration-0.3.0-draft.1.md). Exercices synthétiques, aucune publication ni modification applicative.
+
+Base historique :
+
+**Préversion RC1 : 0.2.0-rc.1** — les 44 contrôles TS01–TS44 sont conservés ; 28 contrôles /67 règles atomiques exécutables. TS03 utilise uniquement des captures synthétiques .invalid. [Tableau actualisé des 44 contrôles](docs/control-implementation-status.md), [preuves TS03](docs/ts03-response-evidence.md), [migration](docs/migration-0.2.0-rc.1.md), [dossier d’intégration app](docs/app-integration-roadmap.fr.md). Cette préversion ne vérifie aucun usage réel de site.
+
+TS08 : [inspections natives](docs/inspection-evidence.md) et [acquisition](docs/search-console-acquisition.md) restent disponibles.
+
+TS02 : le [collecteur prospectif](docs/redirect-collection.md) conserve chaque saut
+HTTP dans les bornes approuvées, puis produit le rapport existant et son rejeu.
+Workflow facultatif non normatif ; aucune évaluation réelle Edikka déduite.
+
+Préparation TS31–33 : [états rendus fournis et comparaison source/DOM](docs/jsonld-rendered-observation.md), sans nouvelle collecte ni verdict. Priorité du 12 octobre : TS08 puis TS12, qualification avant l’application ; TS36 est maintenant disponible ; TS31–33 ensuite.
+
+Préparation TS31–33 : [traitement JSON-LD hors ligne](docs/jsonld-processing.md), puis [extraction HTML attribuée et combinaison des blocs](docs/jsonld-html-observation.md). Cas contradictoires figés et rejeu exact ; base effective, faits visibles et validateurs restent à qualifier. Ces composants n’ajoutent pas de règles TS31–33.
+
+Le [laboratoire TS39](docs/delivery-laboratory.md) ajoute huit expériences figées, 38 échanges HTTP réels entre origine et cache locaux, une correction avec purge et un rejeu hors ligne ; pages et revues restent fictives.
+
+TS39 dispose de [trois règles de diffusion](docs/delivery-evidence.md) : matrice préalable, signaux par contexte et attribution du cache, avec revues liées et inconnues explicites.
