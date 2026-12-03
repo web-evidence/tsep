@@ -2,64 +2,11 @@
 
 Transformer des preuves SEO en décisions vérifiables.
 
-Candidat local **0.3.0-draft.10** du 26 octobre 2026 : sondes publiques bornées TS03/TS06 et preuves d’accès TS07. Non publié ; qualification complète encore requise. Une sonde réussie ne suffit pas à établir la conformité du contrôle complet. [Migration](docs/migration-0.3.0-draft.10.md).
+**Format d’échange de preuves initié par Edikka · [English](README.md)**
 
-Les notes ci-dessous décrivent les versions précédentes.
+La dernière préversion publiée est **TSEP 0.3.0-draft.9**. La branche `main` contient **0.3.0-draft.10**, encore non publiée. [Préversion publiée](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.9) · [Historique](CHANGELOG.md).
 
----
-
-Préparation / preparation **0.3.0-draft.8** : TS07 directives Googlebot, TS05 cohérence des moyens d’exclusion, TS09 preuve représentative et inventaires d’export exacts / Googlebot directives, exclusion-policy consistency, representative exclusion evidence and exact export inventories. [Migration FR/EN](docs/migration-0.3.0-draft.8.md). Préversion publiée le 25 octobre 2026 / Prerelease published on 25 October 2026: [v0.3.0-draft.8](https://github.com/web-evidence/tsep/releases/tag/v0.3.0-draft.8).
-
-Préparation / preparation **0.3.0-draft.4** :44 contrôles avec98 règles atomiques bornées /44 controls with98 bounded atomic rules. TS26–30/37 added;85 prior rules preserved. [Contract](docs/render-transport-evidence.md), [migration](docs/migration-0.3.0-draft.4.md). Qualification evidence is separate; no real site audit or publication.
-
-Préparation0.3.0-draft.3 : 38 contrôles à règles /85 règles, lot TS21/22/40. Cas synthétiques et revues fournies ; aucune indexation réelle ou causalité déduite. [Contrat / contract](docs/indexing-locale-evidence.md), [migration](docs/migration-0.3.0-draft.3.md).
-
-Préparation 0.3.0-draft.2 : 35 contrôles avec règles /79 règles atomiques. Lot TS09/11/19/20/38, source et revues fournies ; [contrat](docs/url-policy-evidence.md), [migration](docs/migration-0.3.0-draft.2.md). Exemples synthétiques, aucune publication ni modification applicative.
-
-[TS25 — présence critique fournie / supplied critical presence](docs/critical-presence-evidence.md), [draft.44 migration](docs/migration-draft.44.md).
-
-[TS24 — rôle x-default fourni / supplied x-default role](docs/xdefault-role-evidence.md), [draft.41 migration](docs/migration-draft.41.md).
-
-[TS23 — hreflang fourni / supplied hreflang](docs/hreflang-reciprocity-evidence.md), [draft.39 migration](docs/migration-draft.39.md).
-
-[TS18 — graphe et inventaires fournis / supplied graph and inventories](docs/graph-reconciliation-evidence.md), [draft.38 migration](docs/migration-draft.38.md).
-
-[TS16 — liens entrants fournis / supplied incoming links](docs/incoming-links-evidence.md), [draft.37 migration](docs/migration-draft.37.md).
-
-[TS17 — liens essentiels fournis / supplied essential links](docs/essential-links-evidence.md), [draft.36 migration](docs/migration-draft.36.md).
-
-[TS15 — fichiers sitemap fournis / supplied sitemap files](docs/sitemap-files-evidence.md), [draft.35 migration](docs/migration-draft.35.md).
-
-[TS33 — validation layers / couches de validation](docs/structured-validation-evidence.md), [draft.34 migration](docs/migration-draft.34.md).
-
-TS32 : [corpus d’identités JSON-LD déclaré](docs/structured-identity-evidence.md), [migration draft.33](docs/migration-draft.33.md). Cohérence du corpus fourni et revues liées ; aucune stabilité temporelle établie.
-TS31 : [preuves JSON-LD/contenu](docs/structured-content-evidence.md), [migration draft.32](docs/migration-draft.32.md). Revues liées aux graphes fournis ; aucune visibilité authentifiée ni résultat enrichi garanti.
-
-TS36 : [suivi après changement](docs/release-monitoring.md), [import et clôture](docs/release-monitoring-intake.md), [migration draft.31](docs/migration-draft.31.md). Cas rédigés uniquement ; aucune échéance réelle future accomplie.
-
-**Préparation 0.3.0-draft.1** — TS13/TS14 uniquement ; règles RC1 conservées, 30 contrôles /70 règles. [Contrat](docs/sitemap-quality-evidence.md), [migration](docs/migration-0.3.0-draft.1.md). Exercices synthétiques, aucune publication ni modification applicative.
-
-Base historique :
-
-**Préversion RC1 : 0.2.0-rc.1** — les 44 contrôles TS01–TS44 sont conservés ; 28 contrôles /67 règles atomiques exécutables. TS03 utilise uniquement des captures synthétiques .invalid. [Tableau actualisé des 44 contrôles](docs/control-implementation-status.md), [preuves TS03](docs/ts03-response-evidence.md), [migration](docs/migration-0.2.0-rc.1.md), [dossier d’intégration app](docs/app-integration-roadmap.fr.md). Cette préversion ne vérifie aucun usage réel de site.
-
-TS08 : [inspections natives](docs/inspection-evidence.md) et [acquisition](docs/search-console-acquisition.md) restent disponibles.
-
-TS02 : le [collecteur prospectif](docs/redirect-collection.md) conserve chaque saut
-HTTP dans les bornes approuvées, puis produit le rapport existant et son rejeu.
-Workflow facultatif non normatif ; aucune évaluation réelle Edikka déduite.
-
-Préparation TS31–33 : [états rendus fournis et comparaison source/DOM](docs/jsonld-rendered-observation.md), sans nouvelle collecte ni verdict. Priorité du 12 octobre : TS08 puis TS12, qualification avant l’application ; TS36 est maintenant disponible ; TS31–33 ensuite.
-
-Préparation TS31–33 : [traitement JSON-LD hors ligne](docs/jsonld-processing.md), puis [extraction HTML attribuée et combinaison des blocs](docs/jsonld-html-observation.md). Cas contradictoires figés et rejeu exact ; base effective, faits visibles et validateurs restent à qualifier. Ces composants n’ajoutent pas de règles TS31–33.
-
-Le [laboratoire TS39](docs/delivery-laboratory.md) ajoute huit expériences figées, 38 échanges HTTP réels entre origine et cache locaux, une correction avec purge et un rejeu hors ligne ; pages et revues restent fictives.
-
-TS39 dispose de [trois règles de diffusion](docs/delivery-evidence.md) : matrice préalable, signaux par contexte et attribution du cache, avec revues liées et inconnues explicites.
-
-# TSEP — format d’échange de preuves
-
-**Technical SEO Evidence Protocol · 0.2.0-rc.1 · initié par Edikka · [English](README.md)**
+[![État de la CI sur main](https://github.com/web-evidence/tsep/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/web-evidence/tsep/actions/workflows/verify.yml?query=branch%3Amain)
 
 Transmettre un audit SEO technique que son destinataire peut examiner, rejouer et
 contester : mêmes identifiants, périmètre explicite, preuves liées aux constats et
@@ -86,7 +33,7 @@ NC, NA ou NT ; les règles atomiques portent pass, fail, not-applicable ou incon
 
 **TS01–TS44 sont les identifiants permanents hérités de la grille 1.1.** La séquence
 de versions TSEP est distincte ; les sources FR/EN et leur provenance restent intactes.
-Soixante-deux règles atomiques précisent vingt-quatre contrôles : TS01, TS02, TS04, TS07, TS08, TS10, TS12, TS15, TS16, TS17, TS18, TS23, TS24, TS31, TS32, TS33, TS34, TS35, TS36, TS39, TS41, TS42, TS43 et TS44. Leurs interpréteurs restent bornés aux preuves fournies. La comparaison
+Le [tableau des 44 contrôles](docs/control-implementation-status.md) indique la couverture et les limites par version. La comparaison
 de contenu TS10-A02 reste une revue humaine fournie et liée aux captures.
 
 Les imports de performance séparent les p75/classes terrain (CrUX) des diagnostics
@@ -201,8 +148,7 @@ Le validateur vérifie les déclarations et les empreintes, pas leur authenticit
 la pertinence de l’intention ni l’exactitude de tous les jugements. Une empreinte
 ne prouve ni l’auteur ni la date réelle de collecte. Les cas fournis sont synthétiques.
 
-L’interpréteur couvre soixante-sept règles dans un sous-ensemble documenté ; les entrées
-non prises en charge restent indéterminées. TS07-A03 compare des captures source/DOM fournies, sans exécuter JavaScript ;
+L’interpréteur a un périmètre documenté. Les entrées non prises en charge restent indéterminées. TS07-A03 compare des captures source/DOM fournies, sans exécuter JavaScript ;
 le plan et les exemptions nécessitent une revue. TS10 compare les signaux d’une famille déclarée et vérifie le rattachement de la revue
 humaine de contenu, sans en garantir la justesse. Un contrôle partiel ne produit jamais de conformité globale.
 Aucun résultat ne garantit indexation, classement ou comportement futur d’un moteur.
@@ -213,7 +159,7 @@ Aucun résultat ne garantit indexation, classement ou comportement futur d’un 
 [Gouvernance](GOVERNANCE.md) · [Contribuer](CONTRIBUTING.md) · [Historique](CHANGELOG.md) ·
 [Clause de recette](docs/acceptance-clause.md) · [Sonde HTTP](probes/README.md).
 
-Citer `TSEP@0.2.0-rc.1:TS07` avec périmètre, résultat, preuve et empreinte d’archive.
+Citer la version utilisée, le contrôle, le périmètre, le résultat, la preuve et l’empreinte d’archive. Pour draft.9, utiliser `TSEP@0.3.0-draft.9:TS07`.
 Textes/données CC BY 4.0, code Apache-2.0 : [licences](LICENSE.md), [citation](CITATION.cff).
 [Développement, vérification complète et dépôt autonome](docs/development.md).
 

@@ -77,6 +77,14 @@ jobs:
           node-version: '24.19.0'
       - name: Select the explicit optional source runtime
         run: echo "TSEP_SOURCE_NODE=$(command -v node)" >> "$GITHUB_ENV"
+      - name: Select OpenSSL 3 on macOS
+        if: runner.os == 'macOS'
+        run: |
+          openssl3="$(brew --prefix openssl@3)/bin/openssl"
+          version="$("$openssl3" version)"
+          printf '%s\n' "$version"
+          [[ "$version" == 'OpenSSL 3.'* ]]
+          printf 'TSEP_OPENSSL=%s\n' "$openssl3" >> "$GITHUB_ENV"
       - name: Verify contract, evidence and reproducible distribution
         run: python -I -B -X utf8 scripts/ci_qualify.py
       - name: Check that verification preserved the checkout
